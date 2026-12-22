@@ -32,7 +32,7 @@ const NavBar = ({ cash, gold, silver }) => {
                 </NavLink>
 
                 <div className='nav-links'>
-                    <NavLink to="/" className='navBtn'><button>Home</button></NavLink>
+                    <NavLink to="/" className='navBtn'><button>Total</button></NavLink>
                     <NavLink to="/cash" className='navBtn'><button>Cash</button></NavLink>
                     <NavLink to="/gold" className='navBtn'><button>Gold</button></NavLink>
                     <NavLink to="/silver" className='navBtn'><button>Silver</button></NavLink>
