@@ -72,7 +72,7 @@ const Gold = ({ gold, setGold }) => {
             <h2 className='selected-quality'>Selected Quality: {seletedQuality + ` ₹` + selectedPrice}</h2>
             <div className='calculator-form'>
                 <input type="text" ref={inputGoldName} placeholder='Enter gold name' />
-                <input type="text" ref={inputGoldGram} placeholder='Enter gold gram' />
+                <input type="number" ref={inputGoldGram} placeholder='Enter gold gram' />
                 <button onClick={countGold}>Check</button>
             </div>
             <div className='item-list'>

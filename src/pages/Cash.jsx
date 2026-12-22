@@ -62,7 +62,7 @@ const Cash = ({ amount, setAmount }) => {
                 <div className='page-heading'><h1>Find Zakat of Cash</h1></div>
                 <div className='cash-form'>
                     <input type="text" placeholder='Enter your amount source ' ref={inputNameRef} />
-                    <input type="text" placeholder='Enter your amount ' ref={inputCashRef} />
+                    <input type="number" placeholder='Enter your amount ' ref={inputCashRef} />
                     <button onClick={Add}>Add</button>
                 </div>
 

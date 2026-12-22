@@ -72,7 +72,7 @@ const Silver = ({ silver, setSilver }) => {
             <h2 className='selected-quality'>Selected Quality: {seletedQuality + ` ₹` + selectedPrice}</h2>
             <div className='calculator-form'>
                 <input type="text" ref={inputSilverName} placeholder='Enter silver name' />
-                <input type="text" ref={inputSilverGram} placeholder='Enter silver gram' />
+                <input type="number" ref={inputSilverGram} placeholder='Enter silver gram' />
                 <button onClick={countSilver}>Check</button>
             </div>
             <div className='item-list'>
